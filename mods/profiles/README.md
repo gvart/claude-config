@@ -1,6 +1,6 @@
 # Profiles
 
-Several Claude accounts on one machine (personal, work, another subscription), all sharing your `CLAUDE.md`, settings, skills, agents, plugins and mods. Each profile keeps its own login and history.
+Several Claude accounts on one machine (personal, work, another subscription), all sharing your `CLAUDE.md`, settings, skills, agents, plugins, mods and MCP servers. Each profile keeps its own login and history.
 
 ![Creating a profile, switching with the picker and by name, and deleting a profile](demo.gif)
 
@@ -27,6 +27,7 @@ Several Claude accounts on one machine (personal, work, another subscription), a
 
 - `~/.claude` is the `default` profile. Others live in `~/.claude-profiles/<name>/`, which links to everything shared in `~/.claude` and keeps its own login and history.
 - A profile's own settings, such as env or `model`, go in its `profile-settings.json`, loaded on top of the shared ones.
+- MCP servers are kept in `~/.claude.json` beside the login, so they aren't linked: on a switch the helper passes the default profile's user-scope servers, plus local-scope ones for the current folder, with `--mcp-config` (needs `jq`). Add servers on `default`, which is where `claude mcp add` in a terminal goes anyway.
 - On a switch the shell helper restarts Claude with `CLAUDE_CONFIG_DIR` set to the profile's folder: the [documented way](https://code.claude.com/docs/en/authentication.md) to stay signed in to several accounts.
 
 ## Limitations
