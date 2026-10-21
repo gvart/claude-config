@@ -1,0 +1,21 @@
+mods/profiles/shell/profiles.zsh
+  s_a77439a7504b55::t_cb59250eb6775a 14-22,25
+mods/profiles/README.md
+  s_a77439a7504b55::t_94388a7fa4a0e7 3,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "2469a4751fe38b627f1b620a58fc0366c03a4832",
+  "prompts": {},
+  "sessions": {
+    "s_a77439a7504b55": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5eeecbb7-6ad4-42b4-9cb7-2fe13c25dace",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "gvart <17303517+gvart@users.noreply.github.com>"
+    }
+  }
+}
