@@ -1,6 +1,6 @@
 {
   "name": "profiles",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Several Claude Code logins over one shared setup: the current profile under the prompt, a /profile picker to switch, and commands to create, edit and delete profiles",
   "author": {
     "name": "gvart"
