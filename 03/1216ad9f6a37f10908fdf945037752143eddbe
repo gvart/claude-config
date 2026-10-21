@@ -1,0 +1,19 @@
+mods/profiles/.claude-plugin/plugin.json
+  s_a77439a7504b55::t_9f31f12a219c74 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "031216ad9f6a37f10908fdf945037752143eddbe",
+  "prompts": {},
+  "sessions": {
+    "s_a77439a7504b55": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5eeecbb7-6ad4-42b4-9cb7-2fe13c25dace",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "gvart <17303517+gvart@users.noreply.github.com>"
+    }
+  }
+}
