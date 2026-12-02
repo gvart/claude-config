@@ -27,6 +27,7 @@ Several Claude accounts on one machine (personal, work, another subscription), a
 
 - `~/.claude` is the `default` profile. Others live in `~/.claude-profiles/<name>/`, which links to everything shared in `~/.claude` and keeps its own login and history.
 - A profile's own settings, such as env or `model`, go in its `profile-settings.json`, loaded on top of the shared ones.
+- Before each launch of a profile, the shell helper checks its links. A missing one is added. One that Claude replaced with a real file or folder (a settings save, a skills sync) is moved to `backups/relinked-<time>/` and linked again. This account's synced skills and plugins are copied into the shared folders, and settings that differ from the shared ones are kept in `profile-settings.json`.
 - MCP servers are kept in `~/.claude.json` beside the login, so they aren't linked: on a switch the helper passes the default profile's user-scope servers, plus local-scope ones for the current folder, with `--mcp-config` (needs `jq`). Add servers on `default`, which is where `claude mcp add` in a terminal goes anyway.
 - On a switch the shell helper restarts Claude with `CLAUDE_CONFIG_DIR` set to the profile's folder: the [documented way](https://code.claude.com/docs/en/authentication.md) to stay signed in to several accounts.
 
